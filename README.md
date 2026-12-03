@@ -55,13 +55,13 @@ INFRA           : Docker / Linux</br>
 
 ### 📝 Recent Qiita Posts
 <!-- QIITA-POSTS:START --><sub></sub>
+- 📝 **[【Advent Calendar 2026 03/25】 OSGeo GeoServerにおけるXMLインジェクション脆弱性について](https://qiita.com/Necoze/items/178bb582efe61c37e915)**  
+<sub></sub><sub></sub>
+- 📝 **[【Advent Calendar 2026 02/25】 TYPO3 CMSにおける情報漏洩脆弱性について](https://qiita.com/Necoze/items/aea05943a17c0a3ea5e1)**  
+<sub></sub><sub></sub>
+- 📝 **[【Advent Calendar 2026 01/25】 PHPにおけるメモリ破損と状態管理に関する脆弱性への対応](https://qiita.com/Necoze/items/ac9632c490b6f9484648)**  
+<sub></sub><sub></sub>
 - 📝 **[情報量の拡張とAIによる執筆支援：最新技術トレンドの考察](https://qiita.com/Necoze/items/5f431725721eeef46a55)**  
-<sub></sub><sub></sub>
-- 📝 **[AI時代における知識伝達と開発のあり方：勉強会からエージェント連携まで](https://qiita.com/Necoze/items/237ae657aac9355344bf)**  
-<sub></sub><sub></sub>
-- 📝 **[テストの「本当に性か」を問うミューテーションテストから、レトロ3Dゲーム開発の最先端まで：技術トレンドの断片的な考察](https://qiita.com/Necoze/items/513b9678a7339316b718)**  
-<sub></sub><sub></sub>
-- 📝 **[AI時代における開発の「質」と「仕組み」：コードレビューからデータ構造まで](https://qiita.com/Necoze/items/a418ebbe0069f51c5199)**  
 <sub></sub><!-- QIITA-POSTS:END -->
 
 ## 🔗 Links
