@@ -55,13 +55,13 @@ INFRA           : Docker / Linux</br>
 
 ### 📝 Recent Qiita Posts
 <!-- QIITA-POSTS:START --><sub></sub>
+- 📝 **[【Advent Calendar 2026 06/25】 Xen Orchestraにおける認証バイパス脆弱性に関するセキュリティ情報](https://qiita.com/Necoze/items/8dbe4a634c1e31c56bd3)**  
+<sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 05/25】 Drupalコアのインストール状態に関する脆弱性について](https://qiita.com/Necoze/items/2cc3be49f4900c60c041)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 04/25】 OSGeo GeoServerにおける認証不備脆弱性について](https://qiita.com/Necoze/items/e3ed074b9b96deda9bf5)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 03/25】 OSGeo GeoServerにおけるXMLインジェクション脆弱性について](https://qiita.com/Necoze/items/178bb582efe61c37e915)**  
-<sub></sub><sub></sub>
-- 📝 **[【Advent Calendar 2026 02/25】 TYPO3 CMSにおける情報漏洩脆弱性について](https://qiita.com/Necoze/items/aea05943a17c0a3ea5e1)**  
 <sub></sub><!-- QIITA-POSTS:END -->
 
 ## 🔗 Links
