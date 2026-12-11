@@ -55,13 +55,13 @@ INFRA           : Docker / Linux</br>
 
 ### 📝 Recent Qiita Posts
 <!-- QIITA-POSTS:START --><sub></sub>
+- 📝 **[技術トレンドの考察：ADの深掘りからセキュリティの「目的志向」へ](https://qiita.com/Necoze/items/9ba2c93c86892ee83672)**  
+<sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 11/25】 PAN-OSにおける認証署名検証の不備に関するセキュリティ情報](https://qiita.com/Necoze/items/0a2338faa29047d21542)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 10/25】 WhatsAppにおける入力検証の不備に関するセキュリティ情報](https://qiita.com/Necoze/items/ae65f3906bd39ce3ae13)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 09/25】 Mitel MiCollabの認証脆弱性に関するセキュリティ情報](https://qiita.com/Necoze/items/ec7f941387be40a255a7)**  
-<sub></sub><sub></sub>
-- 📝 **[【Advent Calendar 2026 08/25】 Mitel MiCollabにおけるファイルアップロード脆弱性に関するセキュリティ情報](https://qiita.com/Necoze/items/090ddedd6beb69a70dd8)**  
 <sub></sub><!-- QIITA-POSTS:END -->
 
 ## 🔗 Links
