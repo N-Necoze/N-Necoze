@@ -55,13 +55,13 @@ INFRA           : Docker / Linux</br>
 
 ### 📝 Recent Qiita Posts
 <!-- QIITA-POSTS:START --><sub></sub>
+- 📝 **[【Advent Calendar 2026 23/25】 Apple iOS/iPadOSにおけるSQLインジェクション脆弱性に関するセキュリティ情報](https://qiita.com/Necoze/items/b1778268e6f7e61629b1)**  
+<sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 22/25】 Mitel MiCollabにおけるOSコマンドインジェクション脆弱性に関する情報提供](https://qiita.com/Necoze/items/fd2cffdc379d172bb99d)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 21/25】 Adobe Experience ManagerにおけるSSRF脆弱性に関するセキュリティ情報](https://qiita.com/Necoze/items/9d2ec4efee11b6113b54)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 20/25】 Veeam Service Provider Consoleの認証バイパス脆弱性に関する情報提供](https://qiita.com/Necoze/items/cdaa5d0cf576fa082a98)**  
-<sub></sub><sub></sub>
-- 📝 **[RPAライセンスという技術的負債に、AIと仕様書で向き合っている話](https://qiita.com/Necoze/items/695124e3f9ff8c35a075)**  
 <sub></sub><!-- QIITA-POSTS:END -->
 
 ## 🔗 Links
