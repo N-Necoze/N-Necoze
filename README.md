@@ -55,13 +55,13 @@ INFRA           : Docker / Linux</br>
 
 ### 📝 Recent Qiita Posts
 <!-- QIITA-POSTS:START --><sub></sub>
+- 📝 **[【Advent Calendar 2026 25/25】 Movable Typeにおける情報漏洩脆弱性（CVE-2026-144980）に関する防御的考察](https://qiita.com/Necoze/items/b24099f36a196865dbc9)**  
+<sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 24/25】 Movable TypeにおけるOSコマンドインジェクション脆弱性に関する情報提供](https://qiita.com/Necoze/items/a1fc9b05ac9c2b8521fa)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 23/25】 Apple iOS/iPadOSにおけるSQLインジェクション脆弱性に関するセキュリティ情報](https://qiita.com/Necoze/items/b1778268e6f7e61629b1)**  
 <sub></sub><sub></sub>
 - 📝 **[【Advent Calendar 2026 22/25】 Mitel MiCollabにおけるOSコマンドインジェクション脆弱性に関する情報提供](https://qiita.com/Necoze/items/fd2cffdc379d172bb99d)**  
-<sub></sub><sub></sub>
-- 📝 **[【Advent Calendar 2026 21/25】 Adobe Experience ManagerにおけるSSRF脆弱性に関するセキュリティ情報](https://qiita.com/Necoze/items/9d2ec4efee11b6113b54)**  
 <sub></sub><!-- QIITA-POSTS:END -->
 
 ## 🔗 Links
